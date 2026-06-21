@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Optimizaciones Snaiker V2 — Optimización profesional de PC para gaming, baja latencia y máximo rendimiento en Windows." />
+  <title>Optimizaciones Snaiker — Rendimiento Extremo para PC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Fondo animado de estrellas -->
+  <canvas id="stars-canvas" aria-hidden="true"></canvas>
+  <div class="gradient-overlay" aria-hidden="true"></div>
+
+  <!-- Navegación -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span>Snaiker<span class="accent">OS</span></span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#beneficios">Beneficios</a>
+        <a href="#optimizaciones">Optimizaciones</a>
+        <a href="#rendimiento">Rendimiento</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="https://wa.me/573502500314?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Optimizaciones%20Snaiker" class="btn btn-primary nav-cta" target="_blank" rel="noopener">
+        Contactar
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="container hero-content">
+      <div class="badge pulse">Disponible — Snaiker V2.0</div>
+      <h1 class="hero-title">
+        <span class="line">Optimizaciones</span>
+        <span class="line gradient-text" id="typed-text">Snaiker</span>
+      </h1>
+      <p class="hero-subtitle">
+        Tu PC optimizada para <strong>gaming</strong>, <strong>baja latencia</strong> y 
+        <strong>máximo rendimiento</strong>. Windows afinado de punta a punta — sin bloatware, 
+        con backup reversible y tweaks probados en el mundo real.
+      </p>
+      <div class="hero-tags">
+        <span class="tag">Windows 10 / 11</span>
+        <span class="tag">Gaming &amp; Streaming</span>
+        <span class="tag">Seguro &amp; Reversible</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#contacto" class="btn btn-primary btn-lg">
+          <span>Obtener Optimización</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#optimizaciones" class="btn btn-ghost btn-lg">Ver qué incluye</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="100">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Dominios bloqueados</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Tweaks de registro</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="50">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Menos procesos</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="section" id="beneficios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Por qué Snaiker</span>
+        <h2>Construido diferente.<br/><span class="gradient-text">Rinde diferente.</span></h2>
+        <p>Cada optimización está pensada para liberar recursos reales — no trucos de placebo.</p>
+      </div>
+      <div class="cards-grid">
+        <article class="feature-card" data-tilt>
+          <div class="card-icon">🎯</div>
+          <h3>Ultra-Baja Latencia</h3>
+          <p>Prioridad GPU/CPU para juegos, mouse sin aceleración, TCP optimizado y throttling de red desactivado para inputs más rápidos.</p>
+          <div class="card-glow"></div>
+        </article>
+        <article class="feature-card" data-tilt>
+          <div class="card-icon">🛡️</div>
+          <h3>Seguro &amp; Reversible</h3>
+          <p>Backup automático del registro antes de aplicar cambios. Versión V2.0 diseñada para ser segura y poder revertir modificaciones.</p>
+          <div class="card-glow"></div>
+        </article>
+        <article class="feature-card" data-tilt>
+          <div class="card-icon">🚀</div>
+          <h3>Sin Bloatware</h3>
+          <p>Telemetría, tareas programadas y servicios innecesarios desactivados. De ~150 procesos a ~50 en segundo plano.</p>
+          <div class="card-glow"></div>
+        </article>
+        <article class="feature-card" data-tilt>
+          <div class="card-icon">🔬</div>
+          <h3>Hardware Inteligente</h3>
+          <p>Detecta automáticamente CPU Intel/AMD y GPU NVIDIA/AMD/Intel para aplicar tweaks específicos a tu equipo.</p>
+          <div class="card-glow"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Optimizaciones interactivas -->
+  <section class="section section-dark" id="optimizaciones">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Qué incluye</span>
+        <h2>Optimizaciones <span class="gradient-text">Core</span></h2>
+        <p>Sistema completo de afinación basado en OPTIMIZACION SNAIKER V2 — más de 8.000 líneas de tweaks automatizados.</p>
+      </div>
+
+      <div class="tabs-wrapper">
+        <div class="tabs-nav" role="tablist">
+          <button class="tab-btn active" data-tab="privacidad" role="tab">🔒 Privacidad</button>
+          <button class="tab-btn" data-tab="limpieza" role="tab">🧹 Limpieza</button>
+          <button class="tab-btn" data-tab="gaming" role="tab">🎮 Gaming</button>
+          <button class="tab-btn" data-tab="red" role="tab">🌐 Red</button>
+          <button class="tab-btn" data-tab="hardware" role="tab">⚙️ CPU/GPU</button>
+          <button class="tab-btn" data-tab="sistema" role="tab">💻 Sistema</button>
+        </div>
+
+        <div class="tabs-content">
+          <div class="tab-panel active" id="tab-privacidad" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Bloqueo de Telemetría &amp; Rastreadores</h3>
+                <p>Bloquea más de 100 dominios de Microsoft, Edge, MSN y telemetría en el archivo hosts del sistema.</p>
+                <ul class="check-list">
+                  <li>Bloqueo de telemetría Microsoft (vortex, watson, diagnostics)</li>
+                  <li>Anuncios Spotlight y sugerencias MSN desactivados</li>
+                  <li>Telemetría NVIDIA, Visual Studio y VS Code off</li>
+                  <li>Servicios DiagTrack, dmwappush y telemetría deshabilitados</li>
+                  <li>~20-30 tareas programadas de recolección de datos off</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="shield-animation">
+                  <div class="shield-ring ring-1"></div>
+                  <div class="shield-ring ring-2"></div>
+                  <div class="shield-center">🛡️</div>
+                </div>
+                <div class="metric-bar">
+                  <span>Rastreadores bloqueados</span>
+                  <div class="bar"><div class="bar-fill" data-width="95"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-limpieza" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Limpieza Profunda del Sistema</h3>
+                <p>Libera entre 5 y 20 GB eliminando archivos temporales, cachés, logs y datos obsoletos.</p>
+                <ul class="check-list">
+                  <li>Temp del usuario, Windows\Temp y Prefetch</li>
+                  <li>Descargas de Windows Update y shadow copies</li>
+                  <li>Datos SRUM y logs de error reporting</li>
+                  <li>Caché de thumbnails, iconos y crash dumps</li>
+                  <li>Historial MRU, archivos recientes y RunMRU</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="disk-visual">
+                  <svg viewBox="0 0 120 120" class="disk-chart">
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#1e3a5f" stroke-width="10"/>
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="url(#diskGrad)" stroke-width="10" 
+                            stroke-dasharray="314" stroke-dashoffset="94" stroke-linecap="round" transform="rotate(-90 60 60)" class="disk-progress"/>
+                    <defs><linearGradient id="diskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#06b6d4"/>
+                    </linearGradient></defs>
+                    <text x="60" y="55" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">+15GB</text>
+                    <text x="60" y="72" text-anchor="middle" fill="#94a3b8" font-size="10">liberados</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-gaming" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Optimizaciones Gaming</h3>
+                <p>Máxima prioridad para juegos con GPU scheduling, DirectX y Game DVR desactivado.</p>
+                <ul class="check-list">
+                  <li>GPU Priority = 8 · CPU Priority = 6 · Scheduling High</li>
+                  <li>Hardware GPU Scheduling (HwSchMode = 2)</li>
+                  <li>Game DVR y grabación en segundo plano OFF</li>
+                  <li>DirectDraw/Direct3D con aceleración hardware</li>
+                  <li>Mouse sin acording · Power Throttling OFF</li>
+                  <li>MMCSS y SystemResponsiveness optimizados</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="fps-comparison">
+                  <div class="fps-bar stock"><span>Stock Win 11</span><div class="fps-value">142 FPS</div></div>
+                  <div class="fps-bar snaiker"><span>Con Snaiker</span><div class="fps-value">+10-20%</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-red" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Red &amp; Latencia Online</h3>
+                <p>TCP/IP afinado para juegos online, streaming y competición con menor ping.</p>
+                <ul class="check-list">
+                  <li>NetworkThrottlingIndex al máximo (sin limitación)</li>
+                  <li>TcpAckFrequency = 1 · TCPNoDelay = 1 por adaptador</li>
+                  <li>netsh: autotuning, chimney, DCA, NetDMA, RSS</li>
+                  <li>Reducción estimada de latencia 30-50%</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="ping-visual">
+                  <div class="ping-dot"></div>
+                  <div class="ping-waves"></div>
+                  <span class="ping-label">Ping optimizado</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-hardware" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>CPU &amp; GPU por Hardware</h3>
+                <p>Detección automática y tweaks específicos para tu procesador y tarjeta gráfica.</p>
+                <ul class="check-list">
+                  <li><strong>Intel:</strong> CPU Parking off, todos los núcleos activos</li>
+                  <li><strong>AMD:</strong> BAM service off, optimizaciones Ryzen</li>
+                  <li><strong>NVIDIA:</strong> Telemetría off, prioridades y latencia</li>
+                  <li><strong>AMD Radeon:</strong> Tweaks específicos Radeon</li>
+                  <li><strong>Intel Graphics:</strong> Optimización iGPU integrada</li>
+                </ul>
+              </div>
+              <div class="panel-visual hardware-detect">
+                <div class="hw-chip" data-hw="intel">Intel CPU</div>
+                <div class="hw-chip" data-hw="amd">AMD CPU</div>
+                <div class="hw-chip" data-hw="nvidia">NVIDIA GPU</div>
+                <div class="hw-chip" data-hw="radeon">Radeon GPU</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-sistema" role="tabpanel">
+            <div class="panel-grid">
+              <div class="panel-info">
+                <h3>Sistema &amp; Memoria</h3>
+                <p>Ajustes de kernel, memoria y sistema de archivos para respuesta instantánea.</p>
+                <ul class="check-list">
+                  <li>DisablePagingExecutive · LargeSystemCache optimizado</li>
+                  <li>fsutil: disablelastaccess · disable8dot3</li>
+                  <li>~15-20 servicios innecesarios desactivados</li>
+                  <li>Backup registro: HKLM\SOFTWARE, SYSTEM, HKCU</li>
+                  <li>Log completo en %temp%\SnaikerOptimizer_V2.log</li>
+                  <li>Guía BIOS incluida (XMP, Resizable BAR, C-States)</li>
+                </ul>
+              </div>
+              <div class="panel-visual">
+                <div class="process-counter">
+                  <div class="process before"><span class="num">150</span><span>Antes</span></div>
+                  <div class="process-arrow">→</div>
+                  <div class="process after"><span class="num">~50</span><span>Después</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rendimiento -->
+  <section class="section" id="rendimiento">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Resultados</span>
+        <h2>Rendimiento <span class="gradient-text">medible</span></h2>
+        <p>Mejoras representativas. Los resultados varían según hardware y juego.</p>
+      </div>
+      <div class="benchmark-card">
+        <div class="benchmark-header">
+          <span class="benchmark-title">Gaming Benchmark · 1080p</span>
+          <span class="benchmark-note">Datos representativos</span>
+        </div>
+        <div class="benchmark-grid">
+          <div class="benchmark-metric">
+            <span class="metric-name">FPS Promedio</span>
+            <div class="metric-compare">
+              <div class="metric-row">
+                <span>Snaiker</span>
+                <div class="metric-bar-h"><div class="fill snaiker" style="width:87%"></div></div>
+                <span class="metric-val accent">+10-20%</span>
+              </div>
+              <div class="metric-row">
+                <span>Stock</span>
+                <div class="metric-bar-h"><div class="fill stock" style="width:65%"></div></div>
+                <span class="metric-val">Base</span>
+              </div>
+            </div>
+          </div>
+          <div class="benchmark-metric">
+            <span class="metric-name">Latencia de Red</span>
+            <div class="metric-compare">
+              <div class="metric-row">
+                <span>Snaiker</span>
+                <div class="metric-bar-h"><div class="fill snaiker" style="width:90%"></div></div>
+                <span class="metric-val accent">-30-50%</span>
+              </div>
+              <div class="metric-row">
+                <span>Stock</span>
+                <div class="metric-bar-h"><div class="fill stock" style="width:55%"></div></div>
+                <span class="metric-val">Base</span>
+              </div>
+            </div>
+          </div>
+          <div class="benchmark-metric">
+            <span class="metric-name">Procesos en BG</span>
+            <div class="metric-compare">
+              <div class="metric-row">
+                <span>Snaiker</span>
+                <div class="metric-bar-h"><div class="fill snaiker" style="width:92%"></div></div>
+                <span class="metric-val accent">~50</span>
+              </div>
+              <div class="metric-row">
+                <span>Stock</span>
+                <div class="metric-bar-h"><div class="fill stock" style="width:70%"></div></div>
+                <span class="metric-val">~150</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proceso -->
+  <section class="section section-dark" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Cómo funciona</span>
+        <h2>Proceso en <span class="gradient-text">4 pasos</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-num">01</div>
+          <div class="timeline-content">
+            <h3>Contacto</h3>
+            <p>Escríbenos por WhatsApp o llámanos. Evaluamos tu PC y objetivos (gaming, streaming, trabajo).</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-num">02</div>
+          <div class="timeline-content">
+            <h3>Backup Automático</h3>
+            <p>Antes de tocar nada, se exporta el registro completo (HKLM + HKCU) para poder revertir.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-num">03</div>
+          <div class="timeline-content">
+            <h3>Optimización Snaiker V2</h3>
+            <p>Se ejecuta el paquete completo: privacidad, limpieza, gaming, red, CPU/GPU y servicios.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-num">04</div>
+          <div class="timeline-content">
+            <h3>Reinicio &amp; Disfruta</h3>
+            <p>Reiniciamos el sistema, verificamos estabilidad y te entregamos el log + guía BIOS opcional.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ interactivo -->
+  <section class="section" id="faq">
+    <div class="container container-narrow">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2>Preguntas <span class="gradient-text">frecuentes</span></h2>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="accordion-item">
+          <button class="accordion-trigger">¿Es compatible con anti-cheat y juegos online?</button>
+          <div class="accordion-body">
+            <p>Snaiker V2 no modifica archivos de juegos ni inyecta software. Optimiza Windows a nivel de sistema, registro y red — compatible con la mayoría de títulos y plataformas.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger">¿Puedo revertir los cambios?</button>
+          <div class="accordion-body">
+            <p>Sí. La V2.0 crea backup automático del registro antes de aplicar tweaks. Puedes restaurar el sistema importando el archivo .reg generado.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger">¿Qué versiones de Windows soporta?</button>
+          <div class="accordion-body">
+            <p>Windows 10 y Windows 11. El script detecta tu hardware (Intel/AMD, NVIDIA/Radeon/Intel) y aplica optimizaciones específicas.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-trigger">¿Cuánto tarda la optimización?</button>
+          <div class="accordion-body">
+            <p>Entre 15 y 45 minutos según el estado del PC. Incluye limpieza profunda, aplicación de tweaks y reinicio recomendado al finalizar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="section contact-section" id="contacto">
+    <div class="container">
+      <div class="contact-card">
+        <div class="contact-glow"></div>
+        <div class="contact-content">
+          <span class="section-tag">Contáctame</span>
+          <h2>¿Listo para <span class="gradient-text">potenciar tu PC</span>?</h2>
+          <p>Optimización profesional con Snaiker V2. Escríbeme y te ayudo a sacar el máximo rendimiento de tu equipo.</p>
+          <div class="contact-methods">
+            <a href="tel:+573502500314" class="contact-btn">
+              <span class="contact-icon">📞</span>
+              <span>
+                <small>Llámame</small>
+                <strong>+57 350 2500 314</strong>
+              </span>
+            </a>
+            <a href="https://wa.me/573502500314?text=Hola%2C%20quiero%20optimizar%20mi%20PC%20con%20Snaiker%20V2" class="contact-btn whatsapp" target="_blank" rel="noopener">
+              <span class="contact-icon">💬</span>
+              <span>
+                <small>WhatsApp</small>
+                <strong>Escribir ahora</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="contact-visual">
+          <div class="orbit">
+            <div class="orbit-item o1">⚡</div>
+            <div class="orbit-item o2">🎮</div>
+            <div class="orbit-item o3">🚀</div>
+            <div class="orbit-core">S</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span>Optimizaciones <strong>Snaiker</strong></span>
+      </div>
+      <p class="footer-copy">© 2026 Snaiker Optimizations · Windows Gaming Performance</p>
+      <a href="tel:+573502500314" class="footer-phone">+57 350 2500 314</a>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a href="https://wa.me/573502500314?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Optimizaciones%20Snaiker" 
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.883 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
